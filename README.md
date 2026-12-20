@@ -51,9 +51,6 @@ npm run build
 - React Router DOM
 - Lucide React (иконки)
 
-## Ссылка на Vercel
-
-[Добавьте ссылку после деплоя]
 
 ## Структура
 
